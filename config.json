@@ -1,0 +1,8 @@
+{
+    "headless": false,
+    "timeout": 30,
+    "retry_attempts": 5,
+    "delay_between_checks": 0.5,
+    "max_price": 500000,
+    "payment_method": "gopay"
+}

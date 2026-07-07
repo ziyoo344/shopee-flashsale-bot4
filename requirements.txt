@@ -1,0 +1,6 @@
+requests==2.31.0
+selenium==4.15.2
+colorama==0.4.6
+pyfiglet==0.8.post1
+fake-useragent==1.4.0
+python-dotenv==1.0.0
